@@ -168,7 +168,7 @@ export const JobCard = ({ job }: JobCardProps) => {
 
                 {/* Hidden clickable surprise trigger */}
                 <div
-                  className="cursor-pointer text-red-500  dark:text-red-300 text-sm text-center bg-primary hover:bg-secondary hover:text-primary hover:font-bold transition-colors border border-primary rounded-lg p-2"
+                  className="cursor-pointer font-bold text-red-500  dark:text-red-300 text-sm text-center bg-primary hover:bg-secondary hover:text-primary hover:font-bold transition-colors border border-primary rounded-lg p-2"
                   onClick={() => setShowSurprise(!showSurprise)}
                 >
                   Click here for a little surprise!
