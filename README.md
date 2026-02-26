@@ -2,7 +2,7 @@
 
 A modern, high-performance job listing portal built with **Next.js 16**, **Tailwind CSS 4**, and **shadcn/ui**. This application provides a seamless experience for searching, filtering, and managing job listings with support for multiple view modes and data export.
 
-![Job Listing Portal](https://job-listing-portal-phi.vercel.app/)
+🔗 **Live Demo:** https://job-listing-portal-phi.vercel.app
 
 ## 🚀 Features
 
@@ -81,3 +81,4 @@ A modern, high-performance job listing portal built with **Next.js 16**, **Tailw
 ---
 
 Built with ❤️ by [Aayush Rai](https://github.com/aayush-rai12)
+
