@@ -20,6 +20,7 @@ import { usePagination } from "@/hooks/usePagination";
 import { useInfiniteScroll } from "@/hooks/useInfiniteScroll";
 import { Job } from "@/types/job";
 import { JobCategory } from "@/types/filters";
+import { UploadResume } from '@/components/UploadResume';
 
 export default function Home() {
   const { isDarkMode, toggleDarkMode } = useDarkMode();
@@ -62,7 +63,6 @@ export default function Home() {
               throw err;
             });
         });
-
         const results = await Promise.all(pagePromises);
         const allJobs: Job[] = results.flatMap(r => r.data || []);
 
@@ -195,6 +195,7 @@ export default function Home() {
                   </p>
                   <ViewToggle mode={viewMode} onChange={setViewMode} />
                 </div>
+                <UploadResume />
                 <SortSelect value={sortBy} onValueChange={setSortBy} />
               </div>
             </div>

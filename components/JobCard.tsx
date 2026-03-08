@@ -4,7 +4,7 @@ import { Job } from "@/types/job";
 import { Card, CardContent, CardFooter, CardHeader } from "./ui/card";
 import { Badge } from "./ui/badge";
 import { Button } from "./ui/button";
-import { Dialog, DialogContent, DialogHeader, DialogTitle,  } from "./ui/dialog";
+import { Dialog, DialogContent, DialogHeader, DialogTitle, } from "./ui/dialog";
 import {
   Building2,
   MapPin,
@@ -168,7 +168,7 @@ export const JobCard = ({ job }: JobCardProps) => {
 
                 {/* Hidden clickable surprise trigger */}
                 <div
-                  className="cursor-pointer font-bold text-red-500  dark:text-red-300 text-sm text-center bg-primary hover:bg-secondary hover:text-primary hover:font-bold transition-colors border border-primary rounded-lg p-2"
+                  className="cursor-pointer font-bold text-red-500  dark:text-red-300 text-sm text-center  hover:bg-secondary hover:text-primary hover:font-bold transition-colors border border-primary rounded-lg p-2"
                   onClick={() => setShowSurprise(!showSurprise)}
                 >
                   Click here for a little surprise!
@@ -204,11 +204,11 @@ export const JobCard = ({ job }: JobCardProps) => {
               </div>
 
               <div className="flex justify-center gap-2 mt-1 ">
-                <Button variant="outline" onClick={() => setOpen(false)}>
+                <Button className="cursor-pointer" variant="outline" onClick={() => setOpen(false)}>
                   Close
                 </Button>
 
-                <Button
+                <Button className="cursor-pointer"
                   onClick={() => {
                     alert(
                       "Soory Boss! Submission blocked! This is a demo project, no real applications are sent."
